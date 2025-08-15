@@ -1,0 +1,47 @@
+@font-face {
+	font-family: "Bricolage Grotesque";
+	font-weight: 500;
+	font-style: normal;
+	src: local("BricolageGrotesque-Regular"),
+
+		url(/fonts/BricolageGrotesque-Regular.woff2) format("woff2"),
+		url(/fonts/BricolageGrotesque-Regular.woff) format("woff"),
+		url(/fonts/BricolageGrotesque-Regular.eot) format("eot");
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Bricolage Grotesque";
+	font-weight: 500;
+	font-style: normal;
+	src: local("BricolageGrotesque-Medium"),
+
+		url(/fonts/BricolageGrotesque-Medium.woff2) format("woff2"),
+		url(/fonts/BricolageGrotesque-Medium.woff) format("woff"),
+		url(/fonts/BricolageGrotesque-Medium.eot) format("eot");
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Bricolage Grotesque";
+	font-weight: 600;
+	font-style: normal;
+	src: local("BricolageGrotesque-SemiBold"),
+
+		url(/fonts/BricolageGrotesque-SemiBold.woff2) format("woff2"),
+		url(/fonts/BricolageGrotesque-SemiBold.woff) format("woff"),
+		url(/fonts/BricolageGrotesque-SemiBold.eot) format("eot");
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Bricolage Grotesque";
+	font-weight: 700;
+	font-style: normal;
+	src: local("BricolageGrotesque-Bold"),
+
+		url(/fonts/BricolageGrotesque-Bold.woff2) format("woff2"),
+		url(/fonts/BricolageGrotesque-Bold.woff) format("woff"),
+		url(/fonts/BricolageGrotesque-Bold.eot) format("eot");
+	font-display: swap;
+}
